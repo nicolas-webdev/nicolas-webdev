@@ -8,10 +8,12 @@
 
 **Buenos Aires → Osaka**
 
-[![Website](https://img.shields.io/badge/Developer_Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://nikorasu.dev)
-[![Mahjong](https://img.shields.io/badge/Mahjong_Profile-C6AE6F?style=for-the-badge&logoColor=white)](https://nikorasu.pro)
+[My journey and contact](https://nicolas-webdev.github.io/) &nbsp;·&nbsp; [日本語プロフィール](https://nicolas-webdev.github.io/ja/)
+
+[![Developer Portfolio](https://img.shields.io/badge/Developer_Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://nikorasu.dev)
+[![Mahjong Profile](https://img.shields.io/badge/Mahjong_Profile-85671D?style=for-the-badge&logoColor=white)](https://nikorasu.pro)
 [![NPMahjong](https://img.shields.io/badge/NPMahjong-1F6F5C?style=for-the-badge)](https://npmahjong.com)
-[![X](https://img.shields.io/badge/@nikorasu__pro-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nikorasu_pro)
+[![@nikorasu_pro on X](https://img.shields.io/badge/@nikorasu__pro-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nikorasu_pro)
 
 </div>
 
@@ -35,7 +37,7 @@ On the mahjong side, I compete professionally in Japan and publish English-langu
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Claude](https://img.shields.io/badge/AI_Assisted_Development-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![AI Assisted Development](https://img.shields.io/badge/AI_Assisted_Development-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 </div>
 
@@ -48,7 +50,8 @@ On the mahjong side, I compete professionally in Japan and publish English-langu
 
 | Project | What it is |
 |:--|:--|
-| 🧩 [**Claude Skills Plugin**](https://github.com/nicolas-webdev/claude-skills-plugin) | Reusable Claude Code skills for consistent writing and landing-page creation |
+| 🦆 [**RubberDock**](https://github.com/nicolas-webdev/docklayout) | Save and switch macOS Dock layouts from the menu bar or the terminal |
+| 🎹 [**Mini Piano**](https://github.com/nicolas-webdev/raycast-mini-piano) | A tiny piano inside Raycast: type to play, hold to sustain |
 | 🀄 [**NPMahjong**](https://npmahjong.com) | English riichi strategy, coaching, game reviews, tools, and JP↔EN localization |
 | 📈 [**MahjongSoul Rank Simulator**](https://github.com/nicolas-webdev/mahjongsoul-rank-simulator) | A small open-source simulator for MahjongSoul rank progression |
 | 🌐 [**nikorasu.dev**](https://nikorasu.dev) | My software, experiments, and product work |
@@ -56,12 +59,12 @@ On the mahjong side, I compete professionally in Japan and publish English-langu
 
 ## 🀄 Mahjong
 
-```text
-2009  Discovered riichi mahjong online in Argentina
-2016  Moved to Japan
-2017  Joined the Japan Professional Mahjong Association
-NOW   Competing, coaching, writing, and building tools from Osaka
-```
+| Year | What happened |
+|:--|:--|
+| **2009** | Discovered riichi mahjong online in Argentina |
+| **2016** | Moved to Japan |
+| **2017** | Joined the Japan Professional Mahjong Association |
+| **Now** | Competing, coaching, writing, and building tools from Osaka |
 
 **日本プロ麻雀協会 16期** · **新人王戦 finalist** · **Tenhou 7-Dan**
 
@@ -78,7 +81,8 @@ Living and working across languages shapes how I build: fewer assumptions, clear
 <div align="center">
 
 ```text
-🀀 🀁 🀂 🀃  ·  🀄 🀅 🀆  ·  🀇 🀈 🀉 🀊 🀋 🀌 🀍 🀎 🀏
+🀀 🀁 🀂 🀃  ·  🀄 🀅 🀆
+🀇 🀈 🀉 🀊 🀋 🀌 🀍 🀎 🀏
 ```
 
 [![Profile views](https://komarev.com/ghpvc/?username=nicolas-webdev&color=C6AE6F&style=flat-square&label=PROFILE+VIEWS)](https://github.com/nicolas-webdev)
