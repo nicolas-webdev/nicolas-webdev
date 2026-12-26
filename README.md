@@ -8,7 +8,7 @@
 
 **Buenos Aires → Osaka**
 
-[My journey and contact](https://nicolas-webdev.github.io/) &nbsp;·&nbsp; [日本語プロフィール](https://nicolas-webdev.github.io/ja/)
+[My journey and contact](https://nicolas-webdev.github.io/) &nbsp;·&nbsp; [日本語](https://nicolas-webdev.github.io/ja/)
 
 [![Developer Portfolio](https://img.shields.io/badge/Developer_Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://nikorasu.dev)
 [![Mahjong Profile](https://img.shields.io/badge/Mahjong_Profile-85671D?style=for-the-badge&logoColor=white)](https://nikorasu.pro)
